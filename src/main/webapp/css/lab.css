@@ -1,0 +1,121 @@
+/*
+ * Небольшие дополнения к оформлению проекта.
+ * Основные цвета, шрифты, кнопки, шапка и карточки берутся из style.css
+ * и clinical-calm.css основного проекта.
+ */
+
+.search-form.lab-search {
+    grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.lab-slot-form {
+    margin: 0;
+}
+
+.lab-slot-form .slot-button {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.slot-button small {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 400;
+}
+
+.lab-slot-static {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    width: 100%;
+    cursor: default;
+}
+
+.demo-accounts .lab-demo-text {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.55;
+    text-transform: none;
+}
+
+.lab-action-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+}
+
+.lab-action-form .lab-reason {
+    width: 170px;
+    min-height: 34px;
+    padding: 7px 10px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    color: var(--ink);
+    background: #ffffff;
+    font: inherit;
+    font-size: 13px;
+}
+
+.lab-action-form .lab-reason:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+.lab-alert {
+    margin-bottom: 16px;
+}
+
+.lab-page-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.lab-demo-text {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.lab-slot-note {
+    margin-top: 18px;
+}
+
+.lab-section-gap {
+    margin-top: 16px;
+}
+
+.lab-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 400;
+}
+
+.lab-check input {
+    width: auto;
+    min-height: auto;
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .search-form.lab-search {
+        grid-template-columns: 1fr;
+    }
+
+    .lab-action-form .lab-reason {
+        width: 100%;
+    }
+}
